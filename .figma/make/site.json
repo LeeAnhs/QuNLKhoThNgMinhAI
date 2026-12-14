@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Quản lý kho hàng, giao dịch và tồn kho cho doanh nghiệp với dashboard phân tích nhu cầu, gợi ý nhập hàng và trợ lý AI hỗ trợ quyết định.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
